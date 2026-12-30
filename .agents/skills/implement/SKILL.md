@@ -28,7 +28,7 @@ Each step results in its own commit, so that a human can review, test and commit
 3. For each step:
    1. Inspect its `TODO(plan) step N` comments, and the code and tests they relate to.
    2. Implement it as described above.
-   3. Run the tests of the affected modules, e.g. `./gradlew :kraftsql:test :kraftsql-local:integrationTest`,
+   3. Run the tests of the affected modules, e.g. `./gradlew :kraftsql:test :examples:integrationTest`,
       and check the results against what the plan expects.
    4. Commit it.
 
